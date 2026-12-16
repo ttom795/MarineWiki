@@ -573,39 +573,6 @@
       }
     },
     {
-      "id": "char-drake",
-      "type": "character",
-      "category": "Player Character",
-      "name": "Doflamingo Drake",
-      "aliases": [
-        "Joseph"
-      ],
-      "status": "Deceased",
-      "race": "Human",
-      "class": "Medic",
-      "affiliation": "Marines",
-      "description": "Entry is struck through in the campaign notes.",
-      "facts": {
-        "Animal Resemblance": "Roseate Spoonbill",
-        "Favorite Number": "44",
-        "Color Motif": "Pink/Navy Blue/Gold",
-        "Specific Smell": "Hair conditioner",
-        "Blood Type": "A+",
-        "Favorite Season/Island": "Summer/ Beachy",
-        "Favorite Food": "Most BBQ foods",
-        "Nationality": "German",
-        "Inner Thoughts": "To be the best in the room at any given time, try to do as many new things before his time ends, trying to remember what happened before",
-        "Favorite Flower": "Spiderlily",
-        "How Often They Bathe": "Twice a day (once he wakes up and before he goes to bed) if available",
-        "Sea of Origin": "North Blue",
-        "Typical Hours Slept": "5-7 hours",
-        "Least Favorite Food": "Snails",
-        "Do They Crunch Ice": "Without a doubt",
-        "Ideal Devil Fruit": "No but if one came across his path that would help his dream he would take it",
-        "Alcohol Tolerance": "Extreme drinker"
-      }
-    },
-    {
       "id": "char-down",
       "type": "character",
       "category": "Player Character",
@@ -613,7 +580,7 @@
       "aliases": [
         "Anthony"
       ],
-      "status": "Deceased",
+      "status": "Active",
       "race": "Skypeian",
       "class": "Brawler Six Powers",
       "affiliation": "Pirates",
@@ -669,41 +636,6 @@
   "affiliation": "Pirates",
   "description": "Yosuke Mi'sen is the scholar of the Merry More Pirates and the eighth member of the crew, joining in the South Blue but denying his place in the crew for several weeks on end until finally caving after the integration of Trench Leon. \n\nAn only child that was raised within the Ryugu Kingdom of Fishman Island to a pair of neglectful and abusive extremist parents, Mi'sen's world was comprised of his books and the constant noise that accompanied his parents preachings of Blauvelt Ancremoor. Growing numb to most forms of physical pain, Mi'sen ventured out to change history revolving around fishmen, especially Blauvelt Ancremoor for the better of the next generation until being captured by Vasily Vintorez and sent aboard a prison vessel on a path towards Impel Down, saved by a freak accident involving Bilge. \n\nHe first gained a bounty of 80,000,000 belly following his escape from the prison vessel and the following raid on the SB05 naval base. It later increased to 90,000,000 belly after a string of events following their misadventures in the Oronorma Kingdom, the island nation of Bellicoze Key and the tourist town of Dusk Teneral."
   },
-    {
-      "id": "char-scudamoore",
-      "type": "character",
-      "category": "Player Character",
-      "name": "Lionel Scudamoore",
-      "aliases": [
-        "Dr. Scudamoore",
-        "Croaker",
-        "ReverieRunaway"
-      ],
-      "status": "Active",
-      "race": "Human",
-      "class": "Medic Field Surgeon",
-      "affiliation": "Marines",
-      "description": "Clean-freak. Former marine.",
-      "facts": {
-        "Animal Resemblance": "Secretary Bird",
-        "Favorite Number": "120",
-        "Color Motif": "White/ Green/ Black",
-        "Specific Smell": "Mint (to keep the bugs and pest away)",
-        "Blood Type": "S",
-        "Favorite Season/Island": "Spring (full of life and beginnings)",
-        "Favorite Food": "Strip Steak with Russet potatoes and green beans",
-        "Nationality": "Swiss",
-        "Inner Thoughts": "Avenge Them All, Redeem Them All, Save Them All",
-        "Favorite Flower": "Aloe Vera",
-        "How Often They Bathe": "Every day, shampoo every other day to keep his hair healthy",
-        "Sea of Origin": "South Blue",
-        "Typical Hours Slept": "Seven",
-        "Least Favorite Food": "Bacon",
-        "Do They Crunch Ice": "Never, terrible for the teeth",
-        "Ideal Devil Fruit": "Legend speaks of a Doctor who could save lives with miracle operations with the use of the Ope Ope",
-        "Alcohol Tolerance": "High (drinks a lot of water when doing so)"
-      }
-    },
     {
       "id": "char-keel",
       "type": "character",

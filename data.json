@@ -803,14 +803,32 @@
       ],
       "status": "Active",
       "race": "Human",
-      "description": "V's #5 favourite emperor. Namesake based on a type of shield. \"Sawkins absolutely gets a Grande Pike Place with a single ice cube in it. Decaf by the way.\" - V\n\nVery perceptive due to almost dying to Dohebi.\n\nAnimal Resemblance: \"Sawkins would probably resemble a German Shepherd or any herding dogs.\" - V"
-    },
+      "description": "V's #5 favourite emperor. Namesake based on a type of shield. \"Sawkins absolutely gets a Grande Pike Place with a single ice cube in it. Decaf by the way.\" - V\n\nVery perceptive due to almost dying to Dohebi.\n\nAnimal Resemblance: \"Sawkins would probably resemble a German Shepherd or any herding dogs.\" - V",
+      "facts": {
+        "Animal Resemblance": "Frigatebird",
+        "Favorite Number": "Two",
+        "Color Motif": "Brown/Grey/Green/Blue",
+        "Specific Smell": "Rain",
+        "Blood Type": "X",
+        "Favorite Season/Island": "Spring",
+        "Favorite Food": "Kebabs",
+        "Nationality": "Canadian",
+        "Inner Thoughts": "Crew, Patrol, Revolution, Jeanne",
+        "Favorite Flower": "Sea Holly",
+        "How Often They Bathe": "Whenever he can",
+        "Sea of Origin": "East Blue",
+        "Typical Hours Slept": "Rarely",
+        "Least Favorite Food": "Hardtack",
+        "Do They Crunch Ice": "He doesn't crunch ice",
+        "Ideal Devil Fruit": "Whatever lets him see his wife fastest",
+        "Alcohol Tolerance": "Decent"
+      },
       {
     "id": "char-joan",
     "type": "character",
     "category": "Emperor",
     "name": "Corbett Joan",
-    "alases": [
+    "aliases": [
         "Queen of Beasts",
         "Apex Predator",
         "She-Beast of the West",

@@ -1478,6 +1478,43 @@
       "description": "Secretly a fucked up psychopath. Wanted to join CP 0."
     },
     {
+  "id":"char-alger",
+  "type":"character",
+  "category": "NPC",
+  "aliases": [
+    "Evergreen",
+    "Verdant Brand",
+    "Upstart Chef",
+    "Shitty Knight"
+  ],
+  "status": "Active",
+  "race": "Nanamand",
+  "affiliation": "Pirates",
+  "description": "Jareth Alger is the cook of the Merry More Pirates, a member of the Tambora Talismen and a former chef of the Shamwick Flat.\n\nBorn on Coron Island located in Paradise, Alger is the eldest of two siblings raised by her parents Jareth Ende and Jareth Connifer. Her father, Ende, served as a knight for the Kingdom of Coron and her mother, Connifer, was a brilliant storyteller that told her many stories about knights, monsters and fantasy. Growing up, Alger wanted to be a great knight like her father, and tell stories of her tales much like her mother. At a certain point, her younger sister, Victoria was born, but two years later the Kingdom of Coron was caught within a war between a massive armada, leaving Ende to leave the protection of his family in the hands of his close friends. Unfortunately, Coron fell, with Ende dying in battle to protect his nation and family. Connifer’s last words to Alger involved her protecting her youngest sibling and to leave the nation anyway possible. Unfortunately, due to the wartorn land, Victoria and Alger got separated, leaving Alger to cope with storytelling, until she was discovered by a younger Lowe Caldera and Tambora Talismen. Taken in, she was used as a member in order to fulfill the desires of Lowe Tambora.\n\nAs a pirate, Alger tries her best to keep a low enough profile that wouldn’t get her noticed all too much in the Grand Line, using her innate ability to wield acid through her body and her martial training from her father and Lowe Caldera in order to maintain security while doing espionage. She has infiltrated many pirate crews in the name of the Tambora Talismen, and is considered a valuable asset to Tambora when it comes to information gathering in that right. Despite it all, her innate nobility and code of honor makes her slip up a few times, and she sometimes cannot bear that amount of backstabbing and deceit that she has to do in order to continue her service to Tambora. The primary reason for her servitude being her desire to rebuild the island of Coron, as well as to learn if her sister still lives in any major way.\n\nAlger’s current escapades land her in the presence of the Merry More Pirates, where she has been specifically tasked to infiltrate Fawkes Keel’s crew in order to feed Tambora information regarding the boy, so that he may find it more difficult to attempt to overthrow the tyrant. Finding great success in her espionage, she is currently the lead chef of the Merry More Pirates and sports a bounty of 12,000,000.
+",
+  "facts": {
+    "Favorite Number": "12",
+    "Animal Resemblance": "Barn owl",
+    "Color Motif":  "Green, white & brown",
+    "Specific Smell": "Smoke, perfume & paper",
+    "Blood Type": "O-",
+    "Favorite Season/Island": "Spring",
+    "Favorite Food":  "Peaches",
+    "Nationality": "Danish",
+    "Inner Thoughts": "Knights, Victoria, Cooking, Writing",
+    "Favorite Flower": "Poppy",
+    "Sea of Origin": "North Blue",
+    "Typical Hours Slept": "4",
+    "Least Favorite Food": "Caviar",
+    "Do They Crunch Ice": "No",
+    "Ideal Devil Fruit": "The Book-Book Fruit",
+    "Alcohol Tolerance": "High"
+  },
+  "notes": [
+    "Jareth Alger was a character inspired heavily by the works of Brian Froud and Jim Henson, which is extremely relevant to everything surrounding her. Sarah from the Labyrinth and Jareth from the same film are heavy inspirations, however Paine from Final Fantasy X-2 also came up during development."
+  ]
+},
+    {
       "id": "group-lowes",
       "type": "group",
       "category": "Crew",

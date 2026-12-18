@@ -240,7 +240,8 @@
       "Laser-Laser",
       "Plastic-Plastic",
       "Rot-Rot",
-      "Boat-Boat"
+      "Boat-Boat",
+      "Alter-Alter"
     ],
     "logia": [
       "Smoke-Smoke",
@@ -499,9 +500,9 @@
       ],
       "status": "Missing In Action",
       "race": "Buccaneer",
-      "devil fruit": "Swamp-Swamp",
       "class": "Barbarian Canonneer",
       "affiliation": "Marines",
+      "devil fruit": "Swamp-Swamp",
       "description": "Ex-slave to Tambora. Big guy, has a bow with a 'z' marking. Called 'most boring marine' by Cozy."
     },
     {
@@ -549,8 +550,8 @@
       "status": "Active",
       "race": "Modified human",
       "class": "Artificer Alchemist",
-      "devil fruit": "Doze-Doze",
       "affiliation": "Marines",
+      "devil fruit": "Doze-Doze",
       "description": "Tiny alcoholic. \n5'2\" per Anthony, 5'1\" per V.",
       "facts": {
         "Animal Resemblance": "Star-nosed mole, rooster",
@@ -621,21 +622,21 @@
       "description": "Shreya Yona is the navigator of the Merry More Pirates and former member of the Cirrus Pirates, joining the crew in the South Blue.\n\nThe only child between the weaponsmith Shreya V'geni and explorer Shreya Dawa, Yona has always had an attraction to adventure. To her dismay, her parents would be taken from her by the jaws of slavery, leaving Yona to fend for herself and eventually join the Cirrus Pirates with the assistance of a pirate named \"Soaring\" Pisco. In a cruel twist of fate, Yona would once again be torn from the warmth of a family by Corbett Joan, leaving the hyena alone once again until eventually meeting one \"Gold Standard\" Ornigol on the island of Etzel Keep. Afterwards, Yona would travel and meet her new captain \"Stampede\" Fawkes Keel.\n\nShe first gained a bounty of 40,000,000 belly following the raid on the SB05 naval base. It later increased to 60,000,000 belly after a string of events following their misadventures in the Oronorma Kingdom, the island nation of Bellicoze Key and the tourist town of Dusk Teneral."
     },
     {
-  "id": "char-misen",
-  "type": "character",
-  "category": "Player Character",
-  "name": "Yosuke Mi'sen",
-  "aliases": [
-    "Black Tongue",
-    "Yousegay Likes'men",
-    "EthanChaotic1"
-  ],
-  "status": "Active",
-  "race": "Fishman",
-  "class": "Savant",
-  "affiliation": "Pirates",
-  "description": "Yosuke Mi'sen is the scholar of the Merry More Pirates and the eighth member of the crew, joining in the South Blue but denying his place in the crew for several weeks on end until finally caving after the integration of Trench Leon. \n\nAn only child that was raised within the Ryugu Kingdom of Fishman Island to a pair of neglectful and abusive extremist parents, Mi'sen's world was comprised of his books and the constant noise that accompanied his parents preachings of Blauvelt Ancremoor. Growing numb to most forms of physical pain, Mi'sen ventured out to change history revolving around fishmen, especially Blauvelt Ancremoor for the better of the next generation until being captured by Vasily Vintorez and sent aboard a prison vessel on a path towards Impel Down, saved by a freak accident involving Bilge. \n\nHe first gained a bounty of 80,000,000 belly following his escape from the prison vessel and the following raid on the SB05 naval base. It later increased to 90,000,000 belly after a string of events following their misadventures in the Oronorma Kingdom, the island nation of Bellicoze Key and the tourist town of Dusk Teneral."
-  },
+      "id": "char-misen",
+      "type": "character",
+      "category": "Player Character",
+      "name": "Yosuke Mi'sen",
+      "aliases": [
+        "Black Tongue",
+        "Yousegay Likes'men",
+        "EthanChaotic1"
+      ],
+      "status": "Active",
+      "race": "Fishman",
+      "class": "Savant",
+      "affiliation": "Pirates",
+      "description": "Yosuke Mi'sen is the scholar of the Merry More Pirates and the eighth member of the crew, joining in the South Blue but denying his place in the crew for several weeks on end until finally caving after the integration of Trench Leon. \n\nAn only child that was raised within the Ryugu Kingdom of Fishman Island to a pair of neglectful and abusive extremist parents, Mi'sen's world was comprised of his books and the constant noise that accompanied his parents preachings of Blauvelt Ancremoor. Growing numb to most forms of physical pain, Mi'sen ventured out to change history revolving around fishmen, especially Blauvelt Ancremoor for the better of the next generation until being captured by Vasily Vintorez and sent aboard a prison vessel on a path towards Impel Down, saved by a freak accident involving Bilge. \n\nHe first gained a bounty of 80,000,000 belly following his escape from the prison vessel and the following raid on the SB05 naval base. It later increased to 90,000,000 belly after a string of events following their misadventures in the Oronorma Kingdom, the island nation of Bellicoze Key and the tourist town of Dusk Teneral."
+    },
     {
       "id": "char-keel",
       "type": "character",
@@ -648,9 +649,9 @@
       ],
       "status": "Active",
       "race": "Buccaneer",
-      "devil fruit": "More-More",
       "class": "Zealot",
       "affiliation": "Pirates",
+      "devil fruit": "More-More",
       "description": "Fawkes Keel is the captain of the Merry More Pirates and the current user of the More More Fruit, establishing his crew after several weeks of operation in the South Blue. \n\nThe only child between Fawkes-Vaka D. Calypso and Fawkes-Vaka Halyard and the heir to the position of chieftain of Brandy Atoll, Keel was born in the Zewao region of Brandy Atoll and was heavily influenced by former comrade of his mother Calypso and uncle Vaka D. Ornigol, Chapman Stede. Inheriting the dream to unlock the Heart of the Sea after gaining a special key from Stede and a hand-me-down tricorn that initally belonged to Allsgrave Tack following the invasion from the Tambora Talismen. With a hunger for battle and copious amounts of food, he plans on taking down Lowe Tambora and his crew with his own and someday hopes to conquer the sea with his many conquests! \n\nHe first gained a bounty of 55,000,000 belly following the raid on the SB05 naval base. It later increased to 100,500,000 belly after a string of events following their misadventures in the Oronorma Kingdom, the island nation of Bellicoze Key and the tourist town of Dusk Teneral."
     },
     {
@@ -678,6 +679,7 @@
       "status": "Active",
       "race": "Merfolk",
       "class": "Musician College of Legends",
+      "affiliation": "Pirates",
       "description": "Battista Vivaldi is the musician of the Merry More Pirates and the former co-owner of The Pearl of the Sea casino, joining the crew in the South Blue.\n\nOne of the children raised by Scarletti and Domenico, Vivaldi was taught the art of deception, ettiquite and disguise in order to help her parent's criminal operation within the Ryugu Kingdom of Fishman Island. However, as Vivaldi grew older, so did her hunger for freedom. Abandoning the criminal life she led amongst her family, she fled to the surface and began a partnership with Snodgrass Daisy-Mae in order to create a casino full of debauchery and degeneracy. At the end of it all though, the life of a criminal could never evade her as she would become a pirate after her betrayal of Warrant Officer Astein Velda.\n\nShe first gained a bounty of 35,000,000 belly following the raid on the SB05 naval base. It later increased to 50,000,000 belly after a string of events following their misadventures in the Oronorma Kingdom, the island nation of Bellicoze Key and the tourist town of Dusk Teneral.",
       "facts": {
         "Animal Resemblance": "Crimson Halfmoon Betta Splendor",
@@ -700,44 +702,44 @@
       }
     },
     {
-    "id": "char-tack",
-    "type": "character",
-    "category": "Emperor",
-    "name": "Allsgrave Tack",
-    "aliases": [
-      "Fool's Gold",
-      "King of Fools",
-      "Lord Allsgrave",
-      "Old Man Moron"
-    ],
-    "status": "Deceased",
-    "race": "Human",
-    "devil fruit": "More-More",
-    "affiliation": "Pirates",
-    "description": "Allsgrave Tack is the captain of the Wishaul Pirates and a former user of the More More Fruit, establishing his crew in the West Blue. \n\nFormerly a businessman running the Allsgrave Barques & Bite, leaving his home of Golhord Providence to become a pirate after being inspired by local pirates that would stop by his shipbuilding and catering company, especially a captain by the name of Black Bell. Leaving his wife, Marianne and his son Wylliam, he built the Friday Departure and eventually shipwrecked on a small island, finding the More More Fruit. For several decades he sailed with his growing crew as an rookie in his 40s. Gaining infamy, rivals and more, he'd end up taking many young apprentices, begrudgingly at first, that would lead to some important names in Chapman Stede, Vaka Calypso and Vaka Ornigol. \n\nAs a pirate, Tack was known for his outlandish and maddening tactics and actions across the world, defacing countless powers of their prestige. Despite his old age, his career lasted a surprisingly long while, taking on countless apprentices and triumphing over hundreds of pirate crews and Marine units. His infamy echoes across the world, as his battles shifted the landscape of several islands across the Grand Line, and his greatest achievement potentially being the Olstomb Crater outside of the Holy City of Mariejois. Fighting foes that had the advantage in age and power, his uncanny ability to improvise and keep his attitude up allowed the determined geezer to gain popularity amongst rookie pirates in his reign known as the “Reign of Fools”. Tack’s impressive power would later inspire the implementation of the Seven Warlords of the Sea from the Marines during his era. \n\nWith a slowly growing bounty over the many decades and battles he fought with other Emperors of the Sea such as Grant Richter, Rakam Dhow and Wallo Sojourner, and powerful Marines such as Admiral Umiryu. At the end of his career, Allsgrave Tack's bounty ended up at an immense  5,464,900,000 belly that was only recently cancelled with the confirmation of his passing by Lowe Tambora.",
-    "facts": {
-      "Signature Laugh": "Gushashasha!",
-      "Animal Resemblance": "Sea otter",
-      "Favorite Number": "+",
-      "Color Motif": "Green, brown and gold",
-      "Specific Smell": "Sweat, ale and dirt",
-      "Blood Type": "Red?",
-      "Favorite Season/Island": "Summer",
-      "Favorite Food": "Shepherd's pie",
-      "Nationality": "English",
-      "Inner Thoughts": "Piracy, XXX, Crew, Nakagoro",
-      "Favorite Flower": "Corpse flower",
-      "Sea of Origin": "West Blue",
-      "Typical Hours Slept": "7",
-      "Least Favorite Food": "Stockfish",
-      "Do They Crunch Ice": "Yes",
-      "Ideal Devil Fruit": "More More Fruit",
-      "Alcohol Tolerance": "Extremely High",
-      "Real World Job": "Door-to-door salesman",
-      "Birthday": "September 8th",
-      "Favorite Color": "Yellow",
-      "Unusual Talents": "Cooking, story-telling and coin-spinning",
-      "Bathing Habits": "Twice a week"
+      "id": "char-tack",
+      "type": "character",
+      "category": "Emperor",
+      "name": "Allsgrave Tack",
+      "aliases": [
+        "Fool's Gold",
+        "King of Fools",
+        "Lord Allsgrave",
+        "Old Man Moron"
+      ],
+      "status": "Deceased",
+      "race": "Human",
+      "affiliation": "Pirates",
+      "devil fruit": "More-More",
+      "description": "Allsgrave Tack is the captain of the Wishaul Pirates and a former user of the More More Fruit, establishing his crew in the West Blue. \n\nFormerly a businessman running the Allsgrave Barques & Bite, leaving his home of Golhord Providence to become a pirate after being inspired by local pirates that would stop by his shipbuilding and catering company, especially a captain by the name of Black Bell. Leaving his wife, Marianne and his son Wylliam, he built the Friday Departure and eventually shipwrecked on a small island, finding the More More Fruit. For several decades he sailed with his growing crew as an rookie in his 40s. Gaining infamy, rivals and more, he'd end up taking many young apprentices, begrudgingly at first, that would lead to some important names in Chapman Stede, Vaka Calypso and Vaka Ornigol. \n\nAs a pirate, Tack was known for his outlandish and maddening tactics and actions across the world, defacing countless powers of their prestige. Despite his old age, his career lasted a surprisingly long while, taking on countless apprentices and triumphing over hundreds of pirate crews and Marine units. His infamy echoes across the world, as his battles shifted the landscape of several islands across the Grand Line, and his greatest achievement potentially being the Olstomb Crater outside of the Holy City of Mariejois. Fighting foes that had the advantage in age and power, his uncanny ability to improvise and keep his attitude up allowed the determined geezer to gain popularity amongst rookie pirates in his reign known as the “Reign of Fools”. Tack’s impressive power would later inspire the implementation of the Seven Warlords of the Sea from the Marines during his era. \n\nWith a slowly growing bounty over the many decades and battles he fought with other Emperors of the Sea such as Grant Richter, Rakam Dhow and Wallo Sojourner, and powerful Marines such as Admiral Umiryu. At the end of his career, Allsgrave Tack's bounty ended up at an immense  5,464,900,000 belly that was only recently cancelled with the confirmation of his passing by Lowe Tambora.",
+      "facts": {
+        "Signature Laugh": "Gushashasha!",
+        "Animal Resemblance": "Sea otter",
+        "Favorite Number": "+",
+        "Color Motif": "Green, brown and gold",
+        "Specific Smell": "Sweat, ale and dirt",
+        "Blood Type": "Red?",
+        "Favorite Season/Island": "Summer",
+        "Favorite Food": "Shepherd's pie",
+        "Nationality": "English",
+        "Inner Thoughts": "Piracy, XXX, Crew, Nakagoro",
+        "Favorite Flower": "Corpse flower",
+        "Sea of Origin": "West Blue",
+        "Typical Hours Slept": "7",
+        "Least Favorite Food": "Stockfish",
+        "Do They Crunch Ice": "Yes",
+        "Ideal Devil Fruit": "More More Fruit",
+        "Alcohol Tolerance": "Extremely High",
+        "Real World Job": "Door-to-door salesman",
+        "Birthday": "September 8th",
+        "Favorite Color": "Yellow",
+        "Unusual Talents": "Cooking, story-telling and coin-spinning",
+        "Bathing Habits": "Twice a week"
       },
       "notes": [
         "Allsgrave Tack was based on Paulsgrave Williams and John Silver, Tack has more bastard children spread across the world than there are members of both parties combined and doubled"
@@ -824,32 +826,32 @@
         "Alcohol Tolerance": "Decent"
       }
     },
-     {
-    "id": "char-joan",
-    "type": "character",
-    "category": "Emperor",
-    "name": "Corbett Joan",
-    "aliases": [
+    {
+      "id": "char-joan",
+      "type": "character",
+      "category": "Emperor",
+      "name": "Corbett Joan",
+      "aliases": [
         "Queen of Beasts",
         "Apex Predator",
         "She-Beast of the West",
         "Ravager"
-    ],
-    "status": "Active",
-    "race": "Human (Three-eye/Long-leg)",
-    "devil fruit": "Griffin Griffin",
-    "affiliation": "Pirates",
-    "description": "Corbett Joan is the captain of the Stray Pirates and the current user of the Griffin Griffin Fruit, establishing her crew in the South Blue. \n\nAlthough her history isn't known very well by the world at large, it is known that she is from the South Blue and had gotten into a conflict with a group of unknown pirates on the island of Baterilla, eventually leaving her stranded on an unmarked island alongside the captain of that crew. For months she and this captain fought over resources until she came across her Devil Fruit on that island and, although the sources tend to conflict, consumed the man due to the carnivorous nature of her power. Later on, with the assistance of her current first mate, known as \"The Whistle\" Oakley Bell, they formed the Stray Pirates as a pair of young women. To this day, the amount of battles fought by the Stray Pirates are some of the highest out of any crew in the modern era. As a pirate, Joan is known for her extremely aggressive nature, but more terrifying is her patience and willingness to strike like a true killer, using psychological warfare more effectively than most professionally trained torturers solely with her presence. Due to this fighting talent, most Marine interceptions are meant to stall for evacuation rather than a true battle. Joan's most well-known bout, aside from her frequent rampages throughout the West Blue, is against one of the world's most famous bounty hunters, formerly named Little Lily in a month long hunt that eventually led to Lily's untimely death. The youngest of the current Four Emperors, she is currently sporting an immense bounty of 4,098,000,000 belly that keeps her neck and neck with \"Port Keep\" Pavise Sawkins in terms of infamy.",
-    "facts": {
+      ],
+      "status": "Active",
+      "race": "Human (Three-eye/Long-leg)",
+      "affiliation": "Pirates",
+      "devil fruit": "Griffin Griffin",
+      "description": "Corbett Joan is the captain of the Stray Pirates and the current user of the Griffin Griffin Fruit, establishing her crew in the South Blue. \n\nAlthough her history isn't known very well by the world at large, it is known that she is from the South Blue and had gotten into a conflict with a group of unknown pirates on the island of Baterilla, eventually leaving her stranded on an unmarked island alongside the captain of that crew. For months she and this captain fought over resources until she came across her Devil Fruit on that island and, although the sources tend to conflict, consumed the man due to the carnivorous nature of her power. Later on, with the assistance of her current first mate, known as \"The Whistle\" Oakley Bell, they formed the Stray Pirates as a pair of young women. To this day, the amount of battles fought by the Stray Pirates are some of the highest out of any crew in the modern era. As a pirate, Joan is known for her extremely aggressive nature, but more terrifying is her patience and willingness to strike like a true killer, using psychological warfare more effectively than most professionally trained torturers solely with her presence. Due to this fighting talent, most Marine interceptions are meant to stall for evacuation rather than a true battle. Joan's most well-known bout, aside from her frequent rampages throughout the West Blue, is against one of the world's most famous bounty hunters, formerly named Little Lily in a month long hunt that eventually led to Lily's untimely death. The youngest of the current Four Emperors, she is currently sporting an immense bounty of 4,098,000,000 belly that keeps her neck and neck with \"Port Keep\" Pavise Sawkins in terms of infamy.",
+      "facts": {
         "Signature Laugh": "Rakikikiki!",
         "Animal Resemblance": "Kangaroo",
         "Favorite Number": "3",
         "Color Motif": "Brown, red and yellow",
         "Blood Type": "O+",
         "Favorite Season/Island": "Winter",
-        "Favorite Food":"Fowl and poultry",
+        "Favorite Food": "Fowl and poultry",
         "Nationality": "French",
-        "Inner Thoughts":"Hunting, Fighting, Bell, Eating",
+        "Inner Thoughts": "Hunting, Fighting, Bell, Eating",
         "Favorite Flower": "Lily",
         "Sea of Origin": "South Blue",
         "Typical Hours Slept": "12+",
@@ -862,8 +864,8 @@
         "Favorite Color": "Red",
         "Unusual Talents": "Tongue tricks, whistling and foraging",
         "Bathing Habits": "Situational"
-    }
-     },
+      }
+    },
     {
       "id": "char-sojourner",
       "type": "character",
@@ -912,19 +914,20 @@
       "description": "Wrath? First Warlord of the sea. Inspired by Beetlejuice."
     },
     {
-  "id": "char-yiban",
-  "type": "character",
-  "category": "Warlord",
-  "name": "Belladonna Xochi-yiban",
-  "aliases": [
-    "Death Row Bloom",
-    "Cell Block Temptress",
-    "The Kiss of Death",
-    "Flower of Passion"
-  ],
-  "status":"Active",
-  "description": "Belladonna Xochi-yiban is the captain of the Bleeding-Heart Pirates, former member of the Kuja Pirates and the current user of the Alter Alter Fruit, establishing her crew within the depths of Impel Down.\n\nBorn the bastard child of the now deceased Kuja researcher Hydrangea and an unknown explorer from the Grand Line, Xochi-yiban departed the Kuja Pirates after the arrival of Thomas Down on the island of Amazon Lily when she witnessed the Love Sickness disease forming within Empress Bluebonnet. Traveling the Grand Line alone for several years, she learned of the power of love and seduction, but found it increasingly interesting that she herself never developed the Love Sickness that she had witnessed in other members of her race. Although she found great success as a pirate and figure of obsession by many men and women across the sea, she was eventually arrested by Navy Vice Admiral Ginryoken and imprisoned in the fifth level of Impel Down. However, this imprisonment would lead to her greatest success as a pirate as she succesfully began to organize that other prisoners of the level and was able to break free by succesfully seducing the former warden of the prison. Becoming the first person to ever seize control of Impel Down, although she was eventually re-arrested by Admiral Kiritaka, she was granted the position as one of the Seven Warlords of the Sea due to her influence and organizational skills\n\nConsistently considered one of the greater warlords by the World Government, she has developed a strange friendship with \"The Quarrel\" Zhilong Locke that seems odd even to most pirates. Amongst the Seven Warlords of the Sea, she has clashed with \"Dowager of Desire\" Idina Marguerite on more than one occassion.\n\nXochi-yiban's bounty is frozen due to the nature of being a Warlord of the Sea, however her last recorded bounty was 320,000,000 belly. Although an impressive bounty, it is clearly outdated and cannot be used to measure her true potential danger to the World Government if she were ever to turn her heels to the Warlords."
-   },
+      "id": "char-yiban",
+      "type": "character",
+      "category": "Warlord",
+      "name": "Belladonna Xochi-yiban",
+      "aliases": [
+        "Death Row Bloom",
+        "Cell Block Temptress",
+        "The Kiss of Death",
+        "Flower of Passion"
+      ],
+      "status": "Active",
+      "devil fruit": "Alter-Alter",
+      "description": "Belladonna Xochi-yiban is the captain of the Bleeding-Heart Pirates, former member of the Kuja Pirates and the current user of the Alter Alter Fruit, establishing her crew within the depths of Impel Down.\n\nBorn the bastard child of the now deceased Kuja researcher Hydrangea and an unknown explorer from the Grand Line, Xochi-yiban departed the Kuja Pirates after the arrival of Thomas Down on the island of Amazon Lily when she witnessed the Love Sickness disease forming within Empress Bluebonnet. Traveling the Grand Line alone for several years, she learned of the power of love and seduction, but found it increasingly interesting that she herself never developed the Love Sickness that she had witnessed in other members of her race. Although she found great success as a pirate and figure of obsession by many men and women across the sea, she was eventually arrested by Navy Vice Admiral Ginryoken and imprisoned in the fifth level of Impel Down. However, this imprisonment would lead to her greatest success as a pirate as she succesfully began to organize that other prisoners of the level and was able to break free by succesfully seducing the former warden of the prison. Becoming the first person to ever seize control of Impel Down, although she was eventually re-arrested by Admiral Kiritaka, she was granted the position as one of the Seven Warlords of the Sea due to her influence and organizational skills\n\nConsistently considered one of the greater warlords by the World Government, she has developed a strange friendship with \"The Quarrel\" Zhilong Locke that seems odd even to most pirates. Amongst the Seven Warlords of the Sea, she has clashed with \"Dowager of Desire\" Idina Marguerite on more than one occassion.\n\nXochi-yiban's bounty is frozen due to the nature of being a Warlord of the Sea, however her last recorded bounty was 320,000,000 belly. Although an impressive bounty, it is clearly outdated and cannot be used to measure her true potential danger to the World Government if she were ever to turn her heels to the Warlords."
+    },
     {
       "id": "char-woodes",
       "type": "character",
@@ -1084,8 +1087,8 @@
       "name": "Kiritaka",
       "aliases": [],
       "status": "Active",
-      "rank": "Admiral",
       "race": "Human",
+      "rank": "Admiral",
       "description": "9ft5. \"Kiritaka orders Signature Bunn Iced Coffee with Lavender cold foam. He always gets the Lavender cold foam to get a foam mustache.\" - V\n\nKiritaka has clashed with Ancremoor on several occasions."
     },
     {
@@ -1109,8 +1112,8 @@
       "name": "Aoshika",
       "aliases": [],
       "status": "Active",
-      "rank": "Admiral",
       "devil fruit": "Port-Port",
+      "rank": "Admiral",
       "description": "8ft4. User of the Port-Port fruit."
     },
     {
@@ -1225,8 +1228,8 @@
       "name": "Astein Velda",
       "aliases": [],
       "status": "Active",
-      "rank": "Warrant Officer",
       "devil fruit": "Pump-Pump",
+      "rank": "Warrant Officer",
       "description": "Devil Fruit: Pump-Pump Fruit. Can motivate surrounding allies, \"pumping\" up their stats. She was originally born in the North Blue, on an island called Gallowstay Island. She had a father that was in the Marines, who later would become a pirate. She has a strict no kill rule and moral code. She was demoted several years prior from Lieutenant to Warrant Officer due to clashing with superior officers in physical confrontations during several missions, as well as for insubordination. She is not the highest ranking officer in her base, but is undoubtedly the strongest, due to being the only one to have been based in the Grand Line at a time. Her sword is a Flanking Company Officer's Sword from 1803. She frequently trains her body and mind, usually training with her blade.",
       "facts": {
         "Favorite Dessert": "Sherbert",
@@ -1446,6 +1449,9 @@
       "aliases": [],
       "status": "Active",
       "description": "Tambora's \"Family\".",
+      "notes": [
+        "Lowe A-a(?), Hedgehog Human, Chompe."
+      ],
       "roster": [
         {
           "name": "Lowe Cavill",
@@ -1515,9 +1521,6 @@
           "name": "Lowe Wiik",
           "age": 51
         }
-      ],
-      "notes": [
-        "Lowe A-a(?), Hedgehog Human, Chompe."
       ]
     },
     {

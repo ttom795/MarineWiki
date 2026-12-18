@@ -1300,6 +1300,43 @@
       "description": "Leader of the pirates invading Hangward Isles."
     },
     {
+  "id": "char-amour",
+  "type": "character",
+  "category": "NPC",
+  "name": "Verduelise Amour",
+  "aliases": [
+    "Lover Boy",
+    "Ballad of the Moron",
+    "Boy"
+  ],
+  "status": "Active",
+  "race": "Human",
+  "affiliation": "Love",
+  "description": "Verduelise Amour is an ally of the Wishing Stars, former student of Guy and a recent addition to the Uprising Sun.",
+  "facts": {
+    "Signature Laugh": "Dokikikiki!",
+    "Animal Resemblance": "Labrador Retriever",
+    "Favorite Number": "2",
+    "Color Motif": "Pink and purple",
+    "Specific Smell": "Perfume and fresh linen",
+    "Blood Type": "Loyal",
+    "Favorite Season/Island": "Whichever he's on at the time",
+    "Favorite Food": "Stew",
+    "Nationality": "French",
+    "Inner Thoughts": "Love, Honor, Women, Strength",
+    "Favorite Flower": "Rose",
+    "Sea of Origin": "Paradise",
+    "Typical Hours Slept": "7",
+    "Least Favorite Food": "Cake",
+    "Do They Crunch Ice": "He doesn't crunch ice",
+    "Ideal Devil Fruit": "The Flower Flower Fruit",
+    "Alcohol Tolerance": "Low"
+  },
+  "notes": [
+    "Amour was heavily inspired by Tamaki Suoh from Ouran Highschool Host Club and Jonathan Joestar from JoJo's Bizarre Adventure."
+  ]
+},
+    {
       "id": "char-fadaha",
       "type": "character",
       "category": "NPC",
